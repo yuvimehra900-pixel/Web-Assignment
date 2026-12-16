@@ -12,92 +12,140 @@
             font-family: 'Trebuchet MS', Arial, sans-serif;
         }
         body {
-            height: 100vh;
+            min-height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
+            padding: 20px;
             background: linear-gradient(90deg, skyblue, purple);
         }
         form {
-            height: 80%;
-            border-radius: 10px;
-            width: 30%;
+            width: 100%;
+            max-width: 520px;
             background-color: white;
-            font-size: 15px;
+            padding: 25px 30px;
+            border-radius: 12px;
         }
         h1 {
+            text-align: center;
             font-family: Georgia, 'Times New Roman', serif;
             font-size: 28px;
-            font-weight: bold;
-            letter-spacing: 1px;
+            margin-bottom: 22px;
         }
-        .basic,.email,.password,.button {
-            width: 90%;
-            margin: auto;
+        .form-row {
+            display: grid;
+            grid-template-columns: 145px 1fr;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 14px;
         }
-        .email,.password,.button,h1 { height: 15%; }
-        input { margin-top: 3%; }
-        .basic { height: 30%; }
-        .button { text-align: center; }
-        button {
-            height: 50%;
+        label { font-weight: 600; }
+        .form-row input:not([type="radio"]):not([type="checkbox"]) {
             width: 100%;
+            min-width: 0;
+            height: 34px;
+            padding: 6px 8px;
+        }
+        .gender {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        .gender label {
+            font-weight: normal;
+        }
+        .terms {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin: 18px 0;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
             background: linear-gradient(90deg, skyblue, purple);
             color: white;
             border: none;
-            border-radius: 10px;
-            font-family: 'Trebuchet MS', Arial, sans-serif;
+            border-radius: 8px;
             font-size: 16px;
             font-weight: bold;
-            letter-spacing: .5px;
             cursor: pointer;
+        }
+        .login {
+            text-align: center;
+            margin-top: 14px;
         }
         a {
             text-decoration: none;
-            font-style: italic;
             font-family: Georgia, 'Times New Roman', serif;
             font-weight: bold;
         }
-        label { font-weight: 600; }
-        @media (max-width: 900px) {
-            form { width: 90%; height: auto; min-height: 80%; padding-bottom: 15px; }
+        @media (max-width: 480px) {
+            form { padding: 22px 18px; }
+            .form-row { grid-template-columns: 1fr; gap: 6px; }
         }
     </style>
 </head>
 <body>
     <form action="">
-        <h1 align="center">Sign Up</h1>
-        <div class="basic">
-            <label for="">First Name:</label>&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-            <input type="text" name="" id=""><br>
-            <label for="">Last Name:</label>&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-            <input type="text" name="" id=""><br>
-            <label for="">Gender:</label>&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-            <input type="radio" name="Gender">Male
-            <input type="radio" name="Gender">Female <br>
-            <label for="">Date of Birth</label>&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-            <input type="date" name="" id=""><br>
-            <label for="">Mobile No:</label>&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-            <input type="tel" name="" id=""><br>
+        <h1>Sign Up</h1>
+
+        <div class="form-row">
+            <label for="firstName">First Name:</label>
+            <input type="text" id="firstName" name="firstName">
         </div>
-        <div class="email">
-            <label for="">Email:</label>&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-            <input type="email" name="" id=""><br>
-            <label for="">Confirm Email:</label>&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;
-            <input type="email" name="" id="">
+
+        <div class="form-row">
+            <label for="lastName">Last Name:</label>
+            <input type="text" id="lastName" name="lastName">
         </div>
-        <div class="password">
-            <label for="">Password:</label> &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-            <input type="password" name="" id=""><br>
-            <label for="">Confirm Password:</label>
-            <input type="password" name="" id=""><br>
+
+        <div class="form-row">
+            <label>Gender:</label>
+            <div class="gender">
+                <label><input type="radio" name="gender" value="Male"> Male</label>
+                <label><input type="radio" name="gender" value="Female"> Female</label>
+            </div>
         </div>
-        <div class="button">
-            <input type="checkbox" name="" id="">
-            Terms & Conditions <br>
-            <button> SignUp </button>
-            <p>Already a member?<a href="Login%20form.html">Log In</a></p>
+
+        <div class="form-row">
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob">
         </div>
+
+        <div class="form-row">
+            <label for="mobile">Mobile No:</label>
+            <input type="tel" id="mobile" name="mobile">
+        </div>
+
+        <div class="form-row">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+        </div>
+
+        <div class="form-row">
+            <label for="confirmEmail">Confirm Email:</label>
+            <input type="email" id="confirmEmail" name="confirmEmail">
+        </div>
+
+        <div class="form-row">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
+        </div>
+
+        <div class="form-row">
+            <label for="confirmPassword">Confirm Password:</label>
+            <input type="password" id="confirmPassword" name="confirmPassword">
+        </div>
+
+        <div class="terms">
+            <input type="checkbox" id="terms" name="terms">
+            <label for="terms">Terms &amp; Conditions</label>
+        </div>
+
+        <button type="submit">Sign Up</button>
+        <p class="login">Already a member? <a href="Login%20form.html">Log In</a></p>
     </form>
 </body>
 </html>
