@@ -1,21 +1,43 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ACHIEVEMENT</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Achievement</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-.con{height:100vh;background:linear-gradient(90deg,rgb(206,111,68),rgb(143,32,32));padding:30px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:35px}
-ul{width:90%;background:white;padding:18px;border-radius:24px;list-style:none;display:flex;justify-content:space-evenly;flex-wrap:wrap;gap:15px}
-li{transition:transform .3s ease} li:hover{transform:scale(1.1)}
-a{text-decoration:none;color:black;font-family:Arial,sans-serif;font-weight:600}
-h1{color:white;font-family:Arial,sans-serif}
-</style></head>
-<body><div class="con"><ul>
-<li><a href="Assignment6.html">HOME</a></li>
-<li><a href="about.html">ABOUT</a></li>
-<li><a href="project.html">PROJECTS</a></li>
-<li><a href="achievement.html">ACHIEVEMENT</a></li>
-<li><a href="contact.html">CONTACT US</a></li>
-</ul><h1>ACHIEVEMENT</h1></div></body></html>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { min-height: 100vh; }
+.con {
+ min-height: 100vh; padding: 30px;
+ background: linear-gradient(90deg, rgb(206,111,68), rgb(143,32,32));
+ display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 35px;
+}
+ul {
+ width: 90%; background: white; padding: 18px; border-radius: 24px;
+ list-style: none; display: flex; justify-content: space-evenly; flex-wrap: wrap; gap: 15px;
+}
+li { transition: transform .3s ease; }
+li:hover { transform: scale(1.1); }
+a { text-decoration: none; color: black; font-family: Arial, sans-serif; font-weight: 600; }
+.content { text-align: center; color: white; font-family: Arial, sans-serif; }
+h1 { margin-bottom: 14px; font-size: 36px; }
+p { font-size: 18px; }
+@media (max-width: 600px) { ul { width: 100%; } h1 { font-size: 28px; } }
+</style>
+</head>
+<body>
+<div class="con">
+<ul>
+<li><a href="Assignment6.html" target="_self">HOME</a></li>
+<li><a href="about.html" target="_self">ABOUT</a></li>
+<li><a href="project.html" target="_self">PROJECTS</a></li>
+<li><a href="achievement.html" target="_self">ACHIEVEMENT</a></li>
+<li><a href="contact.html" target="_self">CONTACT US</a></li>
+</ul>
+<div class="content">
+<h1>ACHIEVEMENT</h1>
+<p>Welcome to my Achievement page.</p>
+</div>
+</div>
+</body>
+</html>
