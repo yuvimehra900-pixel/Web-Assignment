@@ -1,58 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Document</title>
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 6 - Home</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
+        * { margin: 0; padding: 0; box-sizing: border-box; }
         .con {
-            height: 100vh;
+            min-height: 100vh;
             background: linear-gradient(90deg, rgb(237, 128, 221), rgb(248, 0, 202));
             padding: 30px;
-
             display: flex;
             align-items: center;
             justify-content: center;
         }
-
         ul {
             width: 80%;
             background-color: white;
-            padding: 10px;
+            padding: 18px;
             border-radius: 24px;
-            list-style-type: none;
+            list-style: none;
             display: flex;
             justify-content: space-evenly;
+            flex-wrap: wrap;
+            gap: 15px;
         }
-
-        li {
-            transition: transform 0.3s ease;
-        }
-        li:hover {
-            transform: scale(1.1);
-        }
-
+        li { transition: transform 0.3s ease; }
+        li:hover { transform: scale(1.1); }
         a {
             text-decoration: none;
             color: black;
             font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
             font-weight: 600;
         }
+        @media (max-width: 600px) {
+            ul { width: 100%; flex-direction: column; align-items: center; }
+        }
     </style>
 </head>
 <body>
     <div class="con">
         <ul>
-            <li><a href="Assignment6.html">HOME</a></li>
-            <li><a href="about.html">ABOUT</a></li>
-            <li><a href="project.html">PROJECTS</a></li>
-            <li><a href="achievement.html">ACHIEVEMENT</a></li>
-            <li><a href="contact.html">CONTACT US</a></li>
+            <li><a href="Assignment6.html" target="_self">HOME</a></li>
+            <li><a href="about.html" target="_self">ABOUT</a></li>
+            <li><a href="project.html" target="_self">PROJECTS</a></li>
+            <li><a href="achievement.html" target="_self">ACHIEVEMENT</a></li>
+            <li><a href="contact.html" target="_self">CONTACT US</a></li>
         </ul>
     </div>
 </body>
