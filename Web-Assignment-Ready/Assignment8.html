@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Assignments Dashboard</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Gill Sans','Gill Sans MT',Calibri,'Trebuchet MS',sans-serif}
+body{height:100vh;display:flex;overflow:hidden;background:#f4f6f8}
+.sidebar{width:230px;min-width:190px;background:#fff;border-right:1px solid #ddd;overflow-y:auto;padding:12px}
+.sidebar h3{text-align:center;font-size:27px;margin:12px 0 22px;color:#20252b}
+.sidebar ul{list-style:none;display:flex;flex-direction:column;gap:5px}
+.sidebar li a{display:block;text-decoration:none;color:#222;border-radius:9px;padding:11px 12px;text-align:left}
+.sidebar li a:hover,.sidebar li a.active{background:#e8edf3}
+.viewer{flex:1;min-width:0;border:5px solid #111;background:white}
+iframe{width:100%;height:100%;border:0;background:white}
+@media(max-width:650px){body{flex-direction:column}.sidebar{width:100%;height:190px;min-width:0}.sidebar h3{font-size:22px;margin:4px 0 8px}.sidebar ul{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.sidebar li a{text-align:center;padding:7px 3px;font-size:13px}.viewer{height:calc(100vh - 190px);border-width:3px}}
+</style>
+</head>
+<body>
+<aside class="sidebar">
+<h3>ASSIGNMENTS</h3>
+<ul>
+<li><a href="Assignment1.html" target="work" class="active">Assignment 1</a></li>
+<li><a href="Assignment2.html" target="work">Assignment 2</a></li>
+<li><a href="Assignment3.html" target="work">Assignment 3</a></li>
+<li><a href="Assignment4.html" target="work">Assignment 4</a></li>
+<li><a href="Assignment5.html" target="work">Assignment 5</a></li>
+<li><a href="Assignment6.html" target="work">Assignment 6</a></li>
+<li><a href="Assignment7.html" target="work">Assignment 7</a></li>
+<li><a href="Assignment8-preview.html" target="work">Assignment 8</a></li>
+<li><a href="Assignment9.html" target="work">Assignment 9</a></li>
+<li><a href="Login%20form.html" target="work">Assignment 10</a></li>
+<li><a href="Assignment11.html" target="work">Assignment 11</a></li>
+</ul>
+</aside>
+<main class="viewer"><iframe src="Assignment1.html" name="work" title="Selected assignment"></iframe></main>
+<script>
+const links=document.querySelectorAll('.sidebar a');
+links.forEach(link=>link.addEventListener('click',()=>{links.forEach(item=>item.classList.remove('active'));link.classList.add('active')}));
+</script>
+</body>
+</html>

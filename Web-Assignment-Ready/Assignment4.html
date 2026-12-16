@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    .CON{
+        margin-top: 10vh;
+        height:100vh;
+        width: 100%;
+        display: flex;
+        /* justify-content: center; */
+        /* align-items: center; */
+    }
+    .box{
+        height: 100%;
+        width: 25%;
+        /* border: 1px solid black; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    img{
+        width: 100%;
+    }
+</style>
+</head>
+<body>
+    <h1 align="center"> Dynamic Gallery</h1>
+    <div class="CON">
+        <div class="box">
+            <img src="img1.jpg" alt="">
+             <img src="img2.webp" alt="">
+              <img src="img3.webp" alt="">
+              <img src="img4.webp" alt="">
+        </div>
+        <div class="box">
+            <img src="img2.webp" alt="">
+            <img src="img1.jpg">
+            <img src="img4.webp" alt="">
+              <img src="img3.webp" alt="">
+        </div>
+        <div class="box">
+            <img src="img3.webp" alt="">
+            <img src="img4.webp" alt="">
+            <img src="img1.jpg" alt="">
+             <img src="img2.webp" alt="">
+        </div>
+        <div class="box">
+            <img src="img4.webp" alt="">
+            <img src="img3.webp" alt="">
+            <img src="img2.webp" alt="">
+            <img src="img1.jpg" alt="">
+        </div>
+    </div>
+</body>
+</html>

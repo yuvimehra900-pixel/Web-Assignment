@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(90deg, skyblue, purple);
+        }
+        form{
+            height: 80%;
+            border-radius: 10px;
+            width: 30%;
+            background-color: white;
+        }
+        .basic,.email,.password,.button{
+            /* border: 1px solid black; */
+            width: 90%;
+            margin: auto;
+        }
+        .email,.password,.button,h1{
+            height: 15%;
+        }
+        input{
+            margin-top: 3%;
+        }
+        .basic{
+            height: 30%;
+        }
+        .button{
+            text-align: center;
+        }
+        button{
+            height: 50%;
+            width: 100%;
+            background: linear-gradient(90deg, skyblue, purple);
+            color: white;
+            border: none;
+            border-radius: 10px;
+        }
+        a{
+            text-decoration: none;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+        <h1 align="center">Sign Up</h1>
+        <div class="basic">
+            <label for="">First Name:</label>&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="text" name="" id=""><br>
+            <label for="">Last Name:</label>&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="text" name="" id=""><br>
+            <label for="">Gender:</label>&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="radio" name="Gender">Male
+            <input type="radio" name="Gender">Female <br>
+            <label for="">Date of Birth</label>&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="date" name="" id=""><br>
+            <label for="">Mobile No:</label>&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="tel" name="" id=""><br>
+        </div>
+        <div class="email">
+            <label for="">Email:</label>&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="email" name="" id=""><br>
+            <label for="">Confirm Email:</label>&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;
+            <input type="email" name="" id="">
+        </div>
+        <div class="password">
+            <label for="">Password:</label> &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="password" name="" id=""><br>
+            <label for="">Confirm Password:</label>
+            <input type="password" name="" id=""><br>
+        </div>
+        <div class="button">
+            <input type="checkbox" name="" id="">
+            Terms & Conditions <br>
+            <button> SignUp </button>
+            <p>Already a member?<a href="Login form.html">Log In</a></p>
+        </div>
+    </form>
+</body>
+</html>

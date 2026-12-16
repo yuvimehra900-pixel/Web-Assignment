@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(90deg,skyblue,purple);
+        }
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        form{
+            height: 80%;
+            border-radius: 10px;
+            width: 30%;
+            background-color: white;
+
+        }
+        .email,.Password,.login{
+            height: 22.5%;
+            /* border: 1px solid black; */
+            width: 90%;
+            margin: auto;
+        }
+        input{
+            text-align: center;
+            margin-top: 3%;
+            height: 50%;
+            width: 100%;
+            border: 1px solid grey;
+            background-color: lightgray;
+            border-radius: 10px;
+        }
+        .email,.Password,.login{
+            /* margin-top: 3%; */  
+        }
+        h1{
+            margin-top: 10%;
+            margin-bottom: 5%;
+        }
+        .login>p{
+            margin-top: 5%;
+            text-align: center;
+        }
+        .Password>p{
+            margin-top: 3%;
+            color: gray;
+            font-style: italic;
+        }
+        #login{
+            background: linear-gradient(90deg,skyblue,purple);
+            color: white;
+        }
+        a{
+            color: turquoise;
+            text-decoration: none;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+        <h1 align="center">Login Form</h1>
+        <div class="email">
+            <label for="">Email or Phone</label>
+            <input type="text" placeholder="xyz@gmail.com">
+        </div>
+        <div class="Password">
+            <label for="">Password</label>
+            <input type="Password" placeholder="abc@123">
+            <p>Forget Password?</p>
+        </div>
+        <div class="login">
+            <input type="button" value="LOGIN" id="login">
+            <p>Not a Number? <a href="signup.html">Sign Up</a></p>
+
+        </div>
+    </form>
+</body>
+</html>
