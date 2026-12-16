@@ -3,54 +3,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Sign Up Form</title>
     <style>
-        *{
+        * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+            font-family: 'Trebuchet MS', Arial, sans-serif;
         }
-        body{
+        body {
             height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
             background: linear-gradient(90deg, skyblue, purple);
         }
-        form{
+        form {
             height: 80%;
             border-radius: 10px;
             width: 30%;
             background-color: white;
+            font-size: 15px;
         }
-        .basic,.email,.password,.button{
-            /* border: 1px solid black; */
+        h1 {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        .basic,.email,.password,.button {
             width: 90%;
             margin: auto;
         }
-        .email,.password,.button,h1{
-            height: 15%;
-        }
-        input{
-            margin-top: 3%;
-        }
-        .basic{
-            height: 30%;
-        }
-        .button{
-            text-align: center;
-        }
-        button{
+        .email,.password,.button,h1 { height: 15%; }
+        input { margin-top: 3%; }
+        .basic { height: 30%; }
+        .button { text-align: center; }
+        button {
             height: 50%;
             width: 100%;
             background: linear-gradient(90deg, skyblue, purple);
             color: white;
             border: none;
             border-radius: 10px;
+            font-family: 'Trebuchet MS', Arial, sans-serif;
+            font-size: 16px;
+            font-weight: bold;
+            letter-spacing: .5px;
+            cursor: pointer;
         }
-        a{
+        a {
             text-decoration: none;
             font-style: italic;
+            font-family: Georgia, 'Times New Roman', serif;
+            font-weight: bold;
+        }
+        label { font-weight: 600; }
+        @media (max-width: 900px) {
+            form { width: 90%; height: auto; min-height: 80%; padding-bottom: 15px; }
         }
     </style>
 </head>
@@ -86,7 +96,7 @@
             <input type="checkbox" name="" id="">
             Terms & Conditions <br>
             <button> SignUp </button>
-            <p>Already a member?<a href="Login form.html">Log In</a></p>
+            <p>Already a member?<a href="Login%20form.html">Log In</a></p>
         </div>
     </form>
 </body>
