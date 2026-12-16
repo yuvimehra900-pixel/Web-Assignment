@@ -16,52 +16,71 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            padding: 20px;
+            padding: 24px 14px;
             background: linear-gradient(90deg, skyblue, purple);
         }
         form {
             width: 100%;
-            max-width: 520px;
-            background-color: white;
-            padding: 25px 30px;
-            border-radius: 12px;
+            max-width: 460px;
+            background: white;
+            padding: 28px 32px;
+            border-radius: 14px;
+            box-shadow: 0 8px 24px rgba(0,0,0,.15);
         }
         h1 {
             text-align: center;
             font-family: Georgia, 'Times New Roman', serif;
-            font-size: 28px;
-            margin-bottom: 22px;
+            font-size: 30px;
+            margin-bottom: 24px;
+            color: #171717;
         }
         .form-row {
-            display: grid;
-            grid-template-columns: 145px 1fr;
-            align-items: center;
-            gap: 10px;
-            margin-bottom: 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+            margin-bottom: 15px;
         }
-        label { font-weight: 600; }
+        .form-row > label {
+            display: block;
+            font-size: 15px;
+            font-weight: 700;
+            line-height: 1.4;
+        }
         .form-row input:not([type="radio"]):not([type="checkbox"]) {
+            display: block;
             width: 100%;
-            min-width: 0;
-            height: 34px;
-            padding: 6px 8px;
+            height: 40px;
+            padding: 8px 10px;
+            border: 1px solid #b8b8b8;
+            border-radius: 6px;
+            font-size: 15px;
+            background: #fff;
         }
         .gender {
             display: flex;
             align-items: center;
-            gap: 14px;
+            gap: 22px;
+            min-height: 32px;
         }
         .gender label {
-            font-weight: normal;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 15px;
+            font-weight: 400;
         }
+        .gender input { margin: 0; }
         .terms {
             display: flex;
             align-items: center;
             justify-content: center;
             gap: 8px;
-            margin: 18px 0;
+            margin: 20px 0;
+            font-size: 14px;
         }
+        .terms input { width: 16px; height: 16px; }
         button {
+            display: block;
             width: 100%;
             padding: 12px;
             background: linear-gradient(90deg, skyblue, purple);
@@ -74,16 +93,18 @@
         }
         .login {
             text-align: center;
-            margin-top: 14px;
+            margin-top: 15px;
+            font-size: 14px;
         }
         a {
+            color: #6b168e;
             text-decoration: none;
             font-family: Georgia, 'Times New Roman', serif;
             font-weight: bold;
         }
         @media (max-width: 480px) {
-            form { padding: 22px 18px; }
-            .form-row { grid-template-columns: 1fr; gap: 6px; }
+            form { padding: 24px 20px; }
+            h1 { font-size: 27px; }
         }
     </style>
 </head>
